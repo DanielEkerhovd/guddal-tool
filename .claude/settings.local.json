@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /c/Users/Danie/repos/gudtool log --oneline -5)",
+      "Bash(npm create:*)",
+      "Bash(cp -r /c/Users/Danie/repos/gudtool-temp/* /c/Users/Danie/repos/gudtool/)",
+      "Bash(cp /c/Users/Danie/repos/gudtool-temp/.gitignore /c/Users/Danie/repos/gudtool/)",
+      "Bash(rm -rf /c/Users/Danie/repos/gudtool-temp)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
